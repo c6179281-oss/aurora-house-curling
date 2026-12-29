@@ -177,5 +177,4 @@ function refusalReport(dir: string, root: 'game' | 'app', caps: DossierCaps, err
     `(buildDossier stopped at the first it met: ${err.message})`,
   ].join('\n');
 }
-// Aurora House curling entry — submitted for best-curling-game-20261228-2125.
-// Aim, power, curl, sweeping, collisions and house scoring vs AI across 
+
