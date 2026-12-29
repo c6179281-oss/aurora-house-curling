@@ -1,5 +1,5 @@
-// Aurora House curling entry
-// 4-end match vs AI
+// Aurora House curling entry — submitted for best-curling-game-20261228-2125.
+// Aim, power, curl, sweeping, collisions and house scoring vs AI across four ends.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
@@ -177,3 +177,5 @@ function refusalReport(dir: string, root: 'game' | 'app', caps: DossierCaps, err
     `(buildDossier stopped at the first it met: ${err.message})`,
   ].join('\n');
 }
+// Aurora House curling entry — submitted for best-curling-game-20261228-2125.
+// Aim, power, curl, sweeping, collisions and house scoring vs AI across 
